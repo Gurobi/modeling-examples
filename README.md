@@ -428,6 +428,7 @@ You can download the repository containing all examples by clicking [here](https
 - [Farm Planning](farm_planning)
 - [Food Manufacturing](food_manufacturing)
 - [Food Program](food_program)
+- [Gurobean Game](gurobean_optimization_game)
 - [Index Tracking](index_tracking)
 - [Intro to Gurobipy](intro_to_gurobipy)
 - [Intro to Mathematical Optimization Modeling / MILP Tutorial](milp_tutorial)
