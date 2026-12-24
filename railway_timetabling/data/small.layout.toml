@@ -1,0 +1,16 @@
+# Drawing hints for small.txt.
+# Event and constraint IDs are as they appear in small.txt (1-based).
+radius = 0.4
+
+[events]          # event id = [x, y], in inches
+1 = [0.0,  0.0]
+2 = [2.6,  0.0]
+3 = [5.2,  0.0]
+4 = [5.2, -1.95]
+5 = [0.0, -1.95]
+6 = [2.6, -1.95]
+7 = [1.36, -3.42]
+
+[arcs]            # constraint id = drawing hints; unlisted arcs use the defaults
+9  = { label_side = -1 }   # keep the two lower labels outside the triangle
+10 = { label_side = -1 }
